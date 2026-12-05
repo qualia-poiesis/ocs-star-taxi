@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.9900000095367432,
+      1.4402999877929688,
+      2.0850000381469727
+    ],
+    "bounds_min": [
+      -0.9900000095367432,
+      -0.0042500002309679985,
+      -2.0999999046325684
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 6.84360933303833,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.7180249691009521,
+      -0.0074999332427978516
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 24,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "legacy-default-material",
+    "normals": "authored",
+    "requested_camera_distance": 6.84360933303833,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 11672,
+    "vertex_count": 5974,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1639168,
+    "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi-pbr.10d",
+    "sha256": "c9dbaba65e0068caa68b5ac8990d3b53e6200ce600970a6e707150fcd2a6974e"
+  },
+  "textures": {
+    "asset_key": "outputs/ocs-star-taxi-pbr.10d",
+    "hmc_sha256": "11cde81493029b960dcf9246e4ecfd4276ab5503887f5fd734a21438d3bd82c0",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 285813,
+      "camera_distance_applied": 6.84360933303833,
+      "camera_distance_requested": 6.84360933303833,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.7180249691009521,
+        -0.0074999332427978516
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "d9b553edffaffae2858a3e128c1d9f98d5a7e72fc32bdbb0dde2be0a6197ab18",
+      "width": 2048
+    },
+    {
+      "bytes": 225296,
+      "camera_distance_applied": 6.84360933303833,
+      "camera_distance_requested": 6.84360933303833,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.7180249691009521,
+        -0.0074999332427978516
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "49ce84091833b3386b644d6e9f25cd90ef7f15761d80052c1b1bf3c721a458ab",
+      "width": 2048
+    },
+    {
+      "bytes": 229738,
+      "camera_distance_applied": 6.84360933303833,
+      "camera_distance_requested": 6.84360933303833,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.7180249691009521,
+        -0.0074999332427978516
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "3e0adfaff9fba4426fc75ca4e6c3b8d9986263a015d6c948852af27ffd396bad",
+      "width": 2048
+    }
+  ]
+}

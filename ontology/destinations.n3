@@ -1,0 +1,59 @@
+# OCS destinations the Star Taxi can chart. Host catalog USRIs are the addresses.
+# Starman is a visitable heliocentric exhibit of the 2018 Falcon Heavy dummy payload.
+
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix ocs:  <https://webizen.au/ontology/ocs#> .
+
+<did:q42:cosmos:sun>
+    a ocs:CelestialBody , ocs:ChartTarget ;
+    rdfs:label "Sun (Sol)" ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sun:icrf" ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:jplTargetId "10" ;
+    ocs:radiusM "695700000.0"^^xsd:double .
+
+<did:q42:cosmos:earth>
+    a ocs:CelestialBody , ocs:ChartTarget ;
+    rdfs:label "Earth" ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:earth:wgs84" ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:jplTargetId "399" ;
+    ocs:radiusM "6371010.0"^^xsd:double .
+
+<did:q42:cosmos:moon>
+    a ocs:CelestialBody , ocs:ChartTarget ;
+    rdfs:label "Moon (Luna)" ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:moon:icrf" ;
+    ocs:parentFrame <did:q42:cosmos:earth> ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:jplTargetId "301" ;
+    ocs:radiusM "1737400.0"^^xsd:double .
+
+<did:q42:cosmos:mars>
+    a ocs:CelestialBody , ocs:ChartTarget ;
+    rdfs:label "Mars" ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:mars:icrf" ;
+    ocs:parentFrame <did:q42:cosmos:sun> ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:jplTargetId "499" ;
+    ocs:radiusM "3389920.0"^^xsd:double .
+
+<did:q42:cosmos:starman-roadster>
+    a ocs:OcsFrameNode , ocs:ChartTarget , ocs:HistoricalExhibit ;
+    rdfs:label "Starman Roadster exhibit (2018 Falcon Heavy dummy payload homage)" ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sol:starman-roadster" ;
+    ocs:parentFrame <did:q42:cosmos:sun> ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:jplTargetId "-143205" ;
+    ocs:epochTdb "2026-11-16T00:00:00Z" ;
+    ocs:perihelionAu "0.99"^^xsd:double ;
+    ocs:aphelionAu "1.66"^^xsd:double ;
+    ocs:periodDays "557"^^xsd:double ;
+    ocs:radiusM "4.0"^^xsd:double ;
+    ocs:originApproximate "true"^^xsd:boolean ;
+    dct:description "Heliocentric ellipse tracked by JPL Horizons target -143205. Position here is a coarse 1.39 AU placeholder until a Horizons vector capture is packed. Playable craft is the Star Taxi; this node is a pilgrimage destination, not the cabin you fly." ;
+    prov:wasDerivedFrom <https://ssd.jpl.nasa.gov/horizons/> .

@@ -1,0 +1,56 @@
+# Charted OCS paths. A path is an ordered list of USRI waypoints the Grok copilot can fly.
+
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs:  <https://webizen.au/ontology/ocs#> .
+@prefix path: <urn:qualia:design:ocs-star-taxi:path:> .
+
+path:camp-to-moon a ocs:ChartedPath ;
+    rdfs:label "Camp to lunar approach" ;
+    ocs:copilotLine "Charted. LocalEnu camp, PlanetaryWgs84 climb, then HeliocentricIcrf to the Moon." ;
+    ocs:waypoint path:wp-camp , path:wp-leo , path:wp-moon .
+
+path:camp-to-starman a ocs:ChartedPath ;
+    rdfs:label "Camp to Starman exhibit" ;
+    ocs:copilotLine "Starman is still out there. Climb through Earth, then rendezvous on the heliocentric ellipse." ;
+    ocs:waypoint path:wp-camp , path:wp-leo , path:wp-starman .
+
+path:camp-to-sun a ocs:ChartedPath ;
+    rdfs:label "Camp to solar look" ;
+    ocs:copilotLine "Heat-tile belly toward Sol. HUD will overlay the photosphere, then the magnetics prosthetic when the field pack is on." ;
+    ocs:waypoint path:wp-camp , path:wp-leo , path:wp-sun .
+
+path:wp-camp a ocs:Waypoint ;
+    ocs:seq 1 ;
+    ocs:frame <did:q42:place:canberra-public-reference> ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:earth:wgs84" ;
+    ocs:scaleRegime "LocalEnu" ;
+    ocs:altitudeM "4.49"^^xsd:double .
+
+path:wp-leo a ocs:Waypoint ;
+    ocs:seq 2 ;
+    ocs:frame <did:q42:cosmos:earth> ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:earth:wgs84" ;
+    ocs:scaleRegime "PlanetaryWgs84" ;
+    ocs:altitudeM "400000.0"^^xsd:double .
+
+path:wp-moon a ocs:Waypoint ;
+    ocs:seq 3 ;
+    ocs:frame <did:q42:cosmos:moon> ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:moon:icrf" ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:altitudeM "100000.0"^^xsd:double .
+
+path:wp-starman a ocs:Waypoint ;
+    ocs:seq 3 ;
+    ocs:frame <did:q42:cosmos:starman-roadster> ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sol:starman-roadster" ;
+    ocs:scaleRegime "HeliocentricIcrf" .
+
+path:wp-sun a ocs:Waypoint ;
+    ocs:seq 3 ;
+    ocs:frame <did:q42:cosmos:sun> ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sun:icrf" ;
+    ocs:scaleRegime "HeliocentricIcrf" ;
+    ocs:altitudeM "20000000.0"^^xsd:double .

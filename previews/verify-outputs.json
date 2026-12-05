@@ -1,0 +1,53 @@
+{
+  "schema": "synth.output-verification/v1",
+  "target_dir": "C:\\github\\poiesis\\ocs-star-taxi\\dist",
+  "export_dir": "ocs-star-taxi-20261202-space01-densify3b",
+  "quality_profile": "production16",
+  "domain": "made_world",
+  "fiction": true,
+  "did": "did:q42:design:ocs_star_taxi",
+  "strict_replay_verified": true,
+  "checked_count": 3,
+  "format_checks": [
+    {
+      "format": "10d",
+      "target": "ocs-star-taxi.10d",
+      "status": "pass",
+      "runtime_profile": "native-gpu-and-portal-wasm-klod0..klod3",
+      "metrics": {
+        "bytes": 204352,
+        "sha256": "02541522bfb9377cb46dd2490d9d6286ad140e8049ee26940a99101d354e2f4a",
+        "triangles": 11672,
+        "vertices": 5974
+      }
+    },
+    {
+      "format": "10d",
+      "target": "ocs-star-taxi-pbr.10d",
+      "status": "pass",
+      "runtime_profile": "native-gpu-and-portal-wasm-klod0..klod3",
+      "metrics": {
+        "bytes": 1639168,
+        "sha256": "c9dbaba65e0068caa68b5ac8990d3b53e6200ce600970a6e707150fcd2a6974e",
+        "triangles": 11672,
+        "vertices": 5974
+      }
+    },
+    {
+      "format": "emf",
+      "target": "ocs-star-taxi-field.emf",
+      "status": "pass",
+      "runtime_profile": "electromagnetics-q42emf64",
+      "metrics": {
+        "bytes": 4205120,
+        "sha256": "ad6a1308b100e625da9d8489eb41b67262e0f32242492cda9566874bc08f03df"
+      }
+    }
+  ],
+  "native_reviews": [
+    "previews/review-receipt.json",
+    "previews/review-receipt-pbr.json"
+  ],
+  "human_visual_acceptance": "pending_human_review",
+  "overall_technical_status": "pass"
+}
