@@ -60,3 +60,5 @@ part:copilot-grok a made:SimulatedCopilot , made:Component ;
 <https://qualia.poiesis.org/entities/ocs-star-taxi> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+<https://qualia.poiesis.org/entities/ocs-star-taxi> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/ocs-star-taxi#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/ocs-star-taxi#socket-stocking-aref> .
