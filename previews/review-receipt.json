@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 204352,
-    "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi.10d",
+    "path": "\\/?/<workspace>/synth/production/ocs-star-taxi-20261202-space01-densify3b/ocs-star-taxi.10d",
     "sha256": "02541522bfb9377cb46dd2490d9d6286ad140e8049ee26940a99101d354e2f4a"
   },
   "textures": {

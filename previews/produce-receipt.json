@@ -3,7 +3,7 @@
     "binary_drift_detected": true,
     "cargo_pkg_version": "0.1.0",
     "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
-    "current_exe": "C:\\github\\synth\\target-prod\\debug\\synth-mcp.exe",
+    "current_exe": "<workspace>\synth\\target-prod\\debug\\synth-mcp.exe",
     "current_exe_sha256": "ef7e792b099b4e3a827d6e839bda9e27cbc5ceaf34ed0e2645d379c9cde0d048",
     "drift_advice": "synth.exe and synth-mcp.exe SHA-256 digests differ; copy synth.exe over synth-mcp.exe and reload MCP.",
     "enabled_features": [
@@ -106,7 +106,7 @@
   "handle_lifetime": "one source evaluation; only encoded resources in this receipt are durable",
   "hmc": {
     "bytes": 6459822,
-    "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b.hmc",
+    "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b.hmc",
     "sha256": "11cde81493029b960dcf9246e4ecfd4276ab5503887f5fd734a21438d3bd82c0"
   },
   "inputs": [],
@@ -129,10 +129,10 @@
     "total_resource_bytes": 2147483648
   },
   "native_reviews": [
-    "C:\\github\\poiesis\\ocs-star-taxi\\previews\\review-receipt.json",
-    "C:\\github\\poiesis\\ocs-star-taxi\\previews\\review-receipt-pbr.json"
+    "<workspace>\poiesis\\ocs-star-taxi\\previews\\review-receipt.json",
+    "<workspace>\poiesis\\ocs-star-taxi\\previews\\review-receipt-pbr.json"
   ],
-  "presentation_path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b.html",
+  "presentation_path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b.html",
   "producer": {
     "id": "files",
     "version": "2"
@@ -140,12 +140,12 @@
   "quality_profile": "production16",
   "requested_reviews": [
     {
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b-review-0",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b-review-0",
       "resource": "ocs-star-taxi.10d",
       "status": "pending"
     },
     {
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b-review-1",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b-review-1",
       "resource": "ocs-star-taxi-pbr.10d",
       "status": "pending"
     }
@@ -155,70 +155,70 @@
       "bytes": 96216,
       "key": "blueprint.svg",
       "kind": "svg",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\blueprint.svg",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\blueprint.svg",
       "sha256": "25f98c07b6d28bcacfeb703fcf994a5694f15baed5e1a42b3e612b06cb8598c3"
     },
     {
       "bytes": 26485,
       "key": "hud-sheet.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\hud-sheet.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\hud-sheet.png",
       "sha256": "c4c27056b75aa12490f614b8ecbb02e751f17042c84f1639b21af4b72ecb3735"
     },
     {
       "bytes": 4205120,
       "key": "ocs-star-taxi-field.emf",
       "kind": "emf",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi-field.emf",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi-field.emf",
       "sha256": "ad6a1308b100e625da9d8489eb41b67262e0f32242492cda9566874bc08f03df"
     },
     {
       "bytes": 1639168,
       "key": "ocs-star-taxi-pbr.10d",
       "kind": "10d",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi-pbr.10d",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi-pbr.10d",
       "sha256": "c9dbaba65e0068caa68b5ac8990d3b53e6200ce600970a6e707150fcd2a6974e"
     },
     {
       "bytes": 204352,
       "key": "ocs-star-taxi.10d",
       "kind": "10d",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi.10d",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\ocs-star-taxi.10d",
       "sha256": "02541522bfb9377cb46dd2490d9d6286ad140e8049ee26940a99101d354e2f4a"
     },
     {
       "bytes": 4360,
       "key": "spectral-slice.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\spectral-slice.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\spectral-slice.png",
       "sha256": "5743285c8bad62dd281830a95f4710dd267271f37103133eab224532ae7f2bc5"
     },
     {
       "bytes": 49601,
       "key": "surface-albedo.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\surface-albedo.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\surface-albedo.png",
       "sha256": "a7ce3253008dc9475fc7c12450b5fb3820c880e19c0109808f1a5f1ca4d78a4c"
     },
     {
       "bytes": 37467,
       "key": "surface-normal.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\surface-normal.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\surface-normal.png",
       "sha256": "54f242a1a9c7e31d00c0b539a44bcdd51f5aab57e86bd3bb579ccedc17e441fe"
     },
     {
       "bytes": 15812,
       "key": "surface-orm.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\surface-orm.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\surface-orm.png",
       "sha256": "eef9ff7ab30fc08ea6d5ba879fa111c3cd4d4f0817298b947afa483c946102e5"
     },
     {
       "bytes": 38504,
       "key": "turnaround.png",
       "kind": "png",
-      "path": "\\\\?\\C:\\github\\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\turnaround.png",
+      "path": "\\\\?\\<workspace>\synth\\production\\ocs-star-taxi-20261202-space01-densify3b\\turnaround.png",
       "sha256": "4829b8550e30dcf24ae355d48111cfe6a87cb377a9f7d573356884853245012e"
     }
   ],

@@ -1,24 +1,18 @@
-@prefix qualia: <https://qualiadb.org/ontology#> .
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
-@prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/ocs-star-taxi>
-    a poiesis:EngineeredArtefactTwin ;
-    dcterms:title "Ocs Star Taxi" ;
-    dcterms:creator "Timothy Charles Holborn" ;
-    dcterms:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
-    qualia:humanRightsBasis "UDHR Article 27(2) and ICESCR Article 15(1)(c) — moral and material interests of the natural-person author under Permissive Commons" ;
-    qualia:domain "made_world" ;
-    qualia:hasHolographic10dv2 true ;
-    qualia:hasSkl2Rig true ;
-    qualia:hasMrp1MorphTargets true ;
-    qualia:hasEontAffordances true ;
-    qualia:hasGtopBoundaryGraph <https://qualia.poiesis.org/entities/ocs-star-taxi#gtop> ;
-    qualia:stratumL0 "structural_foundation_grade_and_material_continuum_m64" ;
-    qualia:stratumL1 "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports" ;
-    qualia:stratumL2 "thermal_fluid_bus_and_service_wear_morph_dynamics" ;
-    qualia:stratumL3 "alloy_timber_ceramic_polymer_surface_chemistry" ;
-    qualia:stratumL4 "biocompatible_sanitation_food_and_water_stewardship_hygiene" ;
-    qualia:stratumL5 "community_grounds_circular_resource_and_socket_ecology" ;
-    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling" .
+<https://ns.civics.au/entities/ocs-star-taxi> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Orbital Lifting-Body Shuttle (OCS Star Taxi)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetClass "orbital_craft" ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    qualia:stratumL0 "landing_skid_contact_datum_m64" ;
+    qualia:stratumL1 "skl2_landing_strut_docking_and_flap_tree" ;
+    qualia:stratumL2 "rcs_impulse_and_aerothermal_reentry_drag" ;
+    qualia:stratumL3 "silicon_carbide_tiles_titanium_sapphire_glass" ;
+    qualia:stratumL4 "pressurized_crew_cabin_eclss_life_support" ;
+    qualia:stratumL5 "docking_collar_and_orbital_berth_sockets" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_thermal_tiles_and_comms_emf" .

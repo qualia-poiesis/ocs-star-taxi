@@ -1,44 +1,76 @@
-@context:
-  qualia: "https://qualiadb.org/ontology#"
-  poiesis: "https://qualia.poiesis.org/ontology#"
-  dcterms: "http://purl.org/dc/terms/"
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/ocs-star-taxi"
-"@type": "poiesis:EngineeredArtefactTwin"
-domain: "made_world"
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/ocs-star-taxi
+'@type': poiesis:EngineeredArtefactTwin
+name: ocs-star-taxi
+slug: ocs-star-taxi
+title: Orbital Lifting-Body Shuttle (OCS Star Taxi)
+domain: made_world
+asset_class: orbital_craft
 fiction: true
 export_ai_tools: true
-dcterms:title: "Ocs Star Taxi"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Orbital Lifting-Body Shuttle (OCS Star Taxi)
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons & UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "structural_foundation_grade_and_material_continuum_m64"
-  L1: "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports"
-  L2: "thermal_fluid_bus_and_service_wear_morph_dynamics"
-  L3: "alloy_timber_ceramic_polymer_surface_chemistry"
-  L4: "biocompatible_sanitation_food_and_water_stewardship_hygiene"
-  L5: "community_grounds_circular_resource_and_socket_ecology"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling"
+  L0: landing_skid_contact_datum_m64
+  L1: skl2_landing_strut_docking_and_flap_tree
+  L2: rcs_impulse_and_aerothermal_reentry_drag
+  L3: silicon_carbide_tiles_titanium_sapphire_glass
+  L4: pressurized_crew_cabin_eclss_life_support
+  L5: docking_collar_and_orbital_berth_sockets
+  L6_QuantumPhysics: principled_bsdf_thermal_tiles_and_comms_emf
 artifacts:
-  hmc: "dist/ocs-star-taxi.hmc"
-  primary_10d: "dist/ocs-star-taxi-pbr.10d"
+  hmc: dist/ocs-star-taxi.hmc
+  primary_10d: dist/ocs-star-taxi-pbr.10d
   lods:
-    - "dist/lods/lod0.10d"
-    - "dist/lods/lod1.10d"
-    - "dist/lods/lod2.10d"
-  gtop_q42: "dist/ocs-star-taxi-gtop.q42"
-  index_q42: "dist/index.q42"
-  artefact_q42: "dist/artefact.q42"
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/ocs-star-taxi-film-h5.10d
+  - dist/derivatives/ocs-star-taxi-game-h4-slim.10d
+  - dist/derivatives/ocs-star-taxi-cartoon.10d
+  gtop_q42: dist/ocs-star-taxi-gtop.q42
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:3045d7d7ece6e93727a2f9ab67aacc58fba7bc49bd7155a47ba644d54a4a9aab"
-  pre_upgrade_sha256: "3045d7d7ece6e93727a2f9ab67aacc58fba7bc49bd7155a47ba644d54a4a9aab"
+  was_derived_from: urn:sha256:3045d7d7ece6e93727a2f9ab67aacc58fba7bc49bd7155a47ba644d54a4a9aab
+  pre_upgrade_sha256: 3045d7d7ece6e93727a2f9ab67aacc58fba7bc49bd7155a47ba644d54a4a9aab
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -1.28
+  - 0.0
+  - -2.25
+  aabb_max_m:
+  - 1.28
+  - 1.56
+  - 2.25
+  coordinate_frame: right_handed_y_up_meters

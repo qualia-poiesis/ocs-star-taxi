@@ -11,10 +11,10 @@ path:camp-to-moon a ocs:ChartedPath ;
     ocs:copilotLine "Charted. LocalEnu camp, PlanetaryWgs84 climb, then HeliocentricIcrf to the Moon." ;
     ocs:waypoint path:wp-camp , path:wp-leo , path:wp-moon .
 
-path:camp-to-starman a ocs:ChartedPath ;
-    rdfs:label "Camp to Starman exhibit" ;
-    ocs:copilotLine "Starman is still out there. Climb through Earth, then rendezvous on the heliocentric ellipse." ;
-    ocs:waypoint path:wp-camp , path:wp-leo , path:wp-starman .
+path:camp-to-orbital-roadster a ocs:ChartedPath ;
+    rdfs:label "Camp to orbital-roadster exhibit" ;
+    ocs:copilotLine "orbital-roadster is still out there. Climb through Earth, then rendezvous on the heliocentric ellipse." ;
+    ocs:waypoint path:wp-camp , path:wp-leo , path:wp-orbital-roadster .
 
 path:camp-to-sun a ocs:ChartedPath ;
     rdfs:label "Camp to solar look" ;
@@ -42,10 +42,10 @@ path:wp-moon a ocs:Waypoint ;
     ocs:scaleRegime "HeliocentricIcrf" ;
     ocs:altitudeM "100000.0"^^xsd:double .
 
-path:wp-starman a ocs:Waypoint ;
+path:wp-orbital-roadster a ocs:Waypoint ;
     ocs:seq 3 ;
-    ocs:frame <did:q42:cosmos:starman-roadster> ;
-    ocs:usri "urn:omni:v1:physical:observable:standard:sol:starman-roadster" ;
+    ocs:frame <did:q42:cosmos:orbital-roadster-roadster> ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sol:orbital-roadster-roadster" ;
     ocs:scaleRegime "HeliocentricIcrf" .
 
 path:wp-sun a ocs:Waypoint ;

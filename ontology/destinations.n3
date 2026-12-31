@@ -1,5 +1,5 @@
 # OCS destinations the Star Taxi can chart. Host catalog USRIs are the addresses.
-# Starman is a visitable heliocentric exhibit of the 2018 Falcon Heavy dummy payload.
+# orbital-roadster is a visitable heliocentric exhibit of the 2018 Falcon Heavy dummy payload.
 
 @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -42,10 +42,10 @@
     ocs:jplTargetId "499" ;
     ocs:radiusM "3389920.0"^^xsd:double .
 
-<did:q42:cosmos:starman-roadster>
+<did:q42:cosmos:orbital-roadster-roadster>
     a ocs:OcsFrameNode , ocs:ChartTarget , ocs:HistoricalExhibit ;
-    rdfs:label "Starman Roadster exhibit (2018 Falcon Heavy dummy payload homage)" ;
-    ocs:usri "urn:omni:v1:physical:observable:standard:sol:starman-roadster" ;
+    rdfs:label "Orbital Roadster exhibit (2018 Falcon Heavy dummy payload homage)" ;
+    ocs:usri "urn:omni:v1:physical:observable:standard:sol:orbital-roadster-roadster" ;
     ocs:parentFrame <did:q42:cosmos:sun> ;
     ocs:scaleRegime "HeliocentricIcrf" ;
     ocs:jplTargetId "-143205" ;

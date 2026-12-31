@@ -1,12 +1,12 @@
 # Webizen OCS Star Taxi (`ocs-star-taxi`)
 
-Boardable two-seat craft for the Webizen world. Park it at the woodland camp, get in, and climb the existing Omniversal Coordinate System (OCS v2.2.0) from Local ENU through Earth to the Sun, Moon, or the Starman exhibit.
+Boardable two-seat craft for the Webizen world. Park it at the woodland camp, get in, and climb the existing Omniversal Coordinate System (OCS v2.2.0) from Local ENU through Earth to the Sun, Moon, or the orbital-roadster exhibit.
 
 ## Why this craft, not the 2018 Roadster as the cabin
 
-The 2018 Falcon Heavy dummy payload (cherry-red Roadster + Starman mannequin) is the pilgrimage destination. It has no life-support cabin and no HUD. The playable vehicle is this original stainless lozenge taxi: sealed canopy, diegetic HUD, Grok as a simulated copilot.
+The 2018 Falcon Heavy dummy payload (cherry-red Roadster + orbital-roadster mannequin) is the pilgrimage destination. It has no life-support cabin and no HUD. The playable vehicle is this original stainless lozenge taxi: sealed canopy, diegetic HUD, Grok as a simulated copilot.
 
-Starman stays on the heliocentric ellipse (JPL Horizons `-143205`, perihelion 0.99 AU, aphelion 1.66 AU, period ~557 days). Chart a path to it. Do not sit in it to fly.
+orbital-roadster stays on the heliocentric ellipse (JPL Horizons `-143205`, perihelion 0.99 AU, aphelion 1.66 AU, period ~557 days). Chart a path to it. Do not sit in it to fly.
 
 ## Address grid (already in the host)
 
@@ -33,6 +33,6 @@ Same HUD quad. Magnetics, EUV, and other non-visual layers bind as `.emf` / data
 
 - `source/ocs-star-taxi.vibe` — densified SPACE-01 CAD (egg hull, wraparound canopy, heat-tile belly, cabin, wheels); HUD sheet, PBR, EMF
 - `ontology/artefact.n3` — craft
-- `ontology/destinations.n3` — Sun, Earth, Moon, Mars, Starman
-- `ontology/charted-path.n3` — camp→Moon, camp→Starman, camp→Sun
+- `ontology/destinations.n3` — Sun, Earth, Moon, Mars, orbital-roadster
+- `ontology/charted-path.n3` — camp→Moon, camp→orbital-roadster, camp→Sun
 - `refs/generated-*.jpg` — concept stills (generated, not field photographs)

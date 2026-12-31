@@ -1,6 +1,6 @@
 {
   "schema": "synth.output-verification/v1",
-  "target_dir": "C:\\github\\poiesis\\ocs-star-taxi\\dist",
+  "target_dir": "<workspace>\poiesis\\ocs-star-taxi\\dist",
   "export_dir": "ocs-star-taxi-20261202-space01-densify3b",
   "quality_profile": "production16",
   "domain": "made_world",
