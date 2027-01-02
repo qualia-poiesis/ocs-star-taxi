@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 92224,
-    "path": "\\\\?\\C:\\github\\poiesis\\ocs-star-taxi\\dist\\ocs-star-taxi.10d",
+    "path": "ocs-star-taxi/dist/ocs-star-taxi.10d",
     "sha256": "e51fa7bcc9ab64a14649218b1b3f69cd27384dfb058e4e0d0e940243b7578413"
   },
   "textures": {
     "asset_key": "outputs/ocs-star-taxi.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\ocs-star-taxi\\dist\\ocs-star-taxi.hmc",
+    "hmc_path": "ocs-star-taxi/dist/ocs-star-taxi.hmc",
     "hmc_sha256": "d55a89bfdf78e2d7bc5f0de93baee494d6eb61c1f7ed2b869ef8e6adc762abd9",
     "requested": 0,
     "resident": 0
